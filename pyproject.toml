@@ -14,13 +14,13 @@ keywords = [
   "Forem",
   "singer.io",
 ]
-requires-python = ">=3.12"
+requires-python = ">=3.13"
 classifiers = [
   "Programming Language :: Python :: 3 :: Only",
-  "Programming Language :: Python :: 3.12",
   "Programming Language :: Python :: 3.13",
   "Programming Language :: Python :: 3.14",
   "Programming Language :: Python :: 3.15",
+  "Programming Language :: Python :: 3.16",
 ]
 dynamic = [
   "version",
@@ -28,19 +28,19 @@ dynamic = [
 dependencies = [
   "singer-sdk~=0.55.0a1",
 ]
-[[project.authors]]
-name = "Edgar Ramírez-Mondragón"
-email = "edgarrm358@gmail.com"
 [project.license]
 file = "LICENSE"
 [[project.maintainers]]
 name = "Edgar Ramírez-Mondragón"
 email = "edgarrm358@gmail.com"
-[project.scripts]
-tap-forem = "tap_forem.tap:TapForem.cli"
+[[project.authors]]
+name = "Edgar Ramírez-Mondragón"
+email = "edgarrm358@gmail.com"
 [project.urls]
 "Issue Tracker" = "https://github.com/reservoir-data/tap-forem/issues"
 Repository = "https://github.com/reservoir-data/tap-forem"
+[project.scripts]
+tap-forem = "tap_forem.tap:TapForem.cli"
 
 [dependency-groups]
 dev = [
@@ -60,7 +60,11 @@ typing = [
 [tool.hatch.version]
 source = "vcs"
 
+[tool.uv]
+required-version = ">=0.13"
+
 [tool.ruff]
+required-version = ">=0.17"
 line-length = 88
 [tool.ruff.lint]
 select = [
@@ -87,7 +91,7 @@ flake8-annotations.allow-star-arg-any = true
 pydocstyle.convention = "google"
 
 [tool.pyproject-fmt]
-max_supported_python = "3.15"
+max_supported_python = "3.16"
 table_format = "long"
 
 [tool.mypy]
@@ -118,7 +122,7 @@ requires = [
 env_list = [
   "dependencies",
   "typing",
-  { prefix = "3.", start = 12 },
+  { prefix = "3.", start = 13 },
 ]
 [tool.tox.env.dependencies]
 dependency_groups = [ "dev" ]
