@@ -76,9 +76,6 @@ ignore = [
   "FIX002", # line-contains-todo
   "ISC001", # single-line-implicit-string-concatenation
 ]
-per-file-ignores."noxfile.py" = [
-  "ANN",
-]
 per-file-ignores."tests/*" = [
   "ANN201", # missing-return-type-public-function
   "S101",   # assert
