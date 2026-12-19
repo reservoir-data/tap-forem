@@ -24,7 +24,7 @@ class ForemStream(RESTStream[int]):
     @property
     def url_base(self) -> str:
         """Return the API URL root, configurable via tap settings."""
-        return self.config["api_url"]  # type: ignore[no-any-return]
+        return self.config["api_url"]  # mypy: ignore[no-any-return]
 
     @override
     @property
